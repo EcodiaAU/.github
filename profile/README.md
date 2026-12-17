@@ -1,6 +1,6 @@
 ## Ecodia
 
-Ecodia is an AI-native software studio in Australia. We build custom software with impact organisations, nonprofits and charities, conservation collectives and chambers of commerce, where the organisation owns the intellectual property.
+Ecodia is an AI-native software studio in Australia. We build custom software with impact organisations, nonprofits, charities and conservation collectives, where the organisation owns the intellectual property.
 
 ### Selected work
 
